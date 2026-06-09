@@ -1,0 +1,28 @@
+{
+  "urls": {
+    "bankApp": "https://qaplayground.com/bank",
+    "bankDashboard": "https://qaplayground.com/bank/dashboard",
+    "bankAccount": "https://qaplayground.com/bank/accounts",
+    "bankTransactions": "https://qaplayground.com/bank/transactions"
+
+  },
+  "newAccount": {
+    
+    "accountName": "My Savings Account"
+    
+  },
+  "credentials": {
+    "validUser": {
+      "username": "admin",
+      "password": "admin123"
+    },
+    "invalidUser": {
+      "username": "Test",
+      "password": "test123"
+    },
+    "readOnlyUser": {
+      "username": "viewer",
+      "password": "viewer123"
+    }
+  }
+}
