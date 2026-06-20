@@ -55,7 +55,7 @@ test("TC-DASH-04:Recent Transactions table shows up to 5 latest transactions", a
   expect(rowCount).toBeLessThanOrEqual(5);
 });
 
-test.only("TC-DASH-05:Pinned Accounts section supports drag-and-drop reorder", async ({ page, authenticatedPage }) => {
+test("TC-DASH-05:Pinned Accounts section supports drag-and-drop reorder", async ({ page, authenticatedPage }) => {
   const dashboardPageObj = new DashboardPage(page);
   await expect(dashboardPageObj.pinnedAccountSection).toBeVisible();
 await expect(dashboardPageObj.sourceDraggable).toHaveAttribute("draggable", "true");

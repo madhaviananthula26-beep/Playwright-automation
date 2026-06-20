@@ -53,7 +53,7 @@ test("TC-TXN-04:Export transactions as CSV and verify file is downloaded", async
     //await expect(transactionsPageObj.nOTransactionMsg).toBeVisible();
 });
 
-test.only("TC-TXN-05:Open transaction detail page and verify all fields via breadcrumb navigation", async ({ page, authenticatedPage }) => {
+test("TC-TXN-05:Open transaction detail page and verify all fields via breadcrumb navigation", async ({ page, authenticatedPage }) => {
     const transactionsPageObj = new TransactionsPage(page);
     await page.goto(testConfig.urls.bankTransactions, { waitUntil: "domcontentloaded" });
 const href = await transactionsPageObj.transactionLink.first().getAttribute("href");

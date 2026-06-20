@@ -45,7 +45,7 @@ test("TC-LOGIN-04:Pressing Enter in the password field submits the login form", 
      await expect(page).toHaveURL(testConfig.urls.bankDashboard);
 });
 
-test.only("TC-LOGIN-05:Read-only viewer login grants restricted access", async({page})=>{
+test("TC-LOGIN-05:Read-only viewer login grants restricted access", async({page})=>{
     await page.goto(testConfig.urls.bankApp);
     const loginPageObj= new LoginPage(page);
    await loginPageObj.login(testConfig.credentials.readOnlyUser.username, testConfig.credentials.readOnlyUser.password);

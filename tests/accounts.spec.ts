@@ -38,7 +38,7 @@ test("TC-ACC-03:Delete an account with confirmation and verify it is removed", a
 
 });
 
-test.only("TC-ACC-04:Filter accounts by account type", async ({ page, authenticatedPage }) => {
+test("TC-ACC-04:Filter accounts by account type", async ({ page, authenticatedPage }) => {
     const accountsPageObj = new AccountsPage(page);
     await page.goto(testConfig.urls.bankAccount, { waitUntil: "domcontentloaded" });
     const count = await accountsPageObj.accountsBody.count();
